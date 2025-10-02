@@ -10,7 +10,7 @@ export default function StudioPage() {
     {
       step: "2", 
       title: "Product Strategy",
-      description: "Define MVP scope, user stories, and technical requirements. Create a roadmap for launch.",
+      description: "Define product scope, user stories, and technical requirements. Create a roadmap for launch.",
       duration: "1 week",
       icon: "📋"
     },
@@ -19,12 +19,12 @@ export default function StudioPage() {
       title: "Design & Prototype", 
       description: "Create wireframes, user flows, and high-fidelity designs. Build interactive prototypes.",
       duration: "1 week",
-      icon: "🎨"
+      icon: "��"
     },
     {
       step: "4",
       title: "Development",
-      description: "Build your MVP with modern tech stack. Regular updates and testing throughout.",
+      description: "Build your product with modern tech stack. Regular updates and testing throughout.",
       duration: "3 weeks", 
       icon: "⚡"
     },

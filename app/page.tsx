@@ -60,15 +60,15 @@ export default async function Home() {
         cta: "Get Started",
       },
       {
-        name: "MVP Launchpad",
+        name: "Product Launchpad",
         price: "$4,500+",
         popular: true,
         features: [
-          "Complete MVP in 5 weeks",
+          "Complete product in 5 weeks",
           "Full Stack Development",
           "Deployment & launch support",
         ],
-        cta: "Start Your MVP",
+        cta: "Start Your Product",
       },
       {
         name: "Custom Solutions",
@@ -83,7 +83,7 @@ export default async function Home() {
     ],
     faqs: [
       {
-        q: "How long does it take to build an MVP?",
+        q: "How long does it take to build a product?",
         a: "Typically 4-5 weeks from kickoff to launch.",
       },
       {
@@ -120,7 +120,7 @@ export default async function Home() {
                 Trusted by 40+ startups to build & launch
               </span>
               <h1 className='text-4xl md:text-6xl font-semibold tracking-tight'>
-                Turn Your Idea Into a Revenue-Ready MVP in 28 Days
+                Turn Your Idea Into a Revenue-Ready Product in 28 Days
               </h1>
               <p className='text-lg md:text-xl text-muted-foreground max-w-2xl'>
                 {data.about}
@@ -130,7 +130,7 @@ export default async function Home() {
                   href='#contact'
                   className='inline-flex items-center gap-2 rounded-full bg-emerald-500 text-white px-6 py-3 text-sm font-semibold shadow-sm hover:bg-emerald-600 transition animate-pop'
                 >
-                  Launch my MVP <ArrowRight className='size-4' />
+                  Launch my Product <ArrowRight className='size-4' />
                 </a>
                 <a
                   href={`mailto:${data.company.email}`}
@@ -149,7 +149,7 @@ export default async function Home() {
             </div>
             <div className='absolute bottom-4 right-6 hidden md:block'>
               <div className='rounded-2xl bg-white shadow-md border px-3 py-2 text-xs text-emerald-700 animate-float-delayed'>
-                MVP in 5 weeks
+                Product in 5 weeks
               </div>
             </div>
           </div>
@@ -224,7 +224,7 @@ export default async function Home() {
             Our Achievement
           </h2>
           <p className='text-muted-foreground mt-2 text-center'>
-            Milestones we’re proud of.
+            Milestones we're proud of.
           </p>
           <div className='grid grid-cols-2 md:grid-cols-4 gap-6 mt-8'>
             {data.achievements.map((a, i) => (
@@ -249,7 +249,7 @@ export default async function Home() {
             A proven four-step approach for shipping fast.
           </p>
           <div className='grid md:grid-cols-4 gap-6 mt-8'>
-            {["MVP Roadmap", "Design Prototype", "Build & Test", "Go Live"].map(
+            {["Product Roadmap", "Design Prototype", "Build & Test", "Go Live"].map(
               (step, i) => (
                 <div key={step} className='relative rounded-xl border p-6'>
                   <div className='text-sm text-muted-foreground'>
@@ -321,7 +321,7 @@ export default async function Home() {
           <div className='grid md:grid-cols-2 gap-6 mt-8'>
             {data.testimonials.map((t, i) => (
               <div key={i} className='interactive-card p-6'>
-                <p className='text-sm md:text-base'>“{t.quote}”</p>
+                <p className='text-sm md:text-base'>"{t.quote}"</p>
                 <div className='text-sm text-muted-foreground mt-4'>
                   — {t.name}
                 </div>
