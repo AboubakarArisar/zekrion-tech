@@ -1,3 +1,7 @@
+import Reveal from "../components/reveal";
+import PageHero from "../components/page-hero";
+import { ArrowRight } from "lucide-react";
+
 export default function BlogPage() {
   const posts = [
     { title: "Shipping MVPs in Weeks", excerpt: "How we reduce scope and ship faster.", date: "Oct 2025" },
@@ -6,21 +10,32 @@ export default function BlogPage() {
   ];
 
   return (
-    <main className='py-16 md:py-24'>
-      <div className='mx-auto max-w-6xl px-6'>
-        <h1 className='text-3xl md:text-4xl font-semibold text-center'>Blog</h1>
-        <p className='text-muted-foreground mt-2 text-center'>Ideas and lessons learned while shipping products.</p>
-        <div className='grid md:grid-cols-3 gap-6 mt-10'>
-          {posts.map((p) => (
-            <article key={p.title} className='rounded-xl border p-6 bg-card/60'>
-              <div className='text-xs text-muted-foreground'>{p.date}</div>
-              <h2 className='mt-2 font-medium'>{p.title}</h2>
-              <p className='text-sm text-muted-foreground mt-2'>{p.excerpt}</p>
-              <a href='#' className='inline-block mt-4 text-emerald-700 hover:underline text-sm'>Read more →</a>
-            </article>
-          ))}
+    <main>
+      <PageHero
+        title="The"
+        highlight="Blog"
+        subtitle="Ideas and lessons learned while shipping products."
+      />
+
+      <section className="py-14 md:py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="grid md:grid-cols-3 gap-6">
+            {posts.map((p, i) => (
+              <Reveal key={p.title} delay={(i % 3) * 100}>
+                <article className="interactive-card spotlight-card group flex h-full flex-col p-6">
+                  <div className="text-xs font-medium text-emerald-600">{p.date}</div>
+                  <h2 className="mt-2 text-lg font-semibold">{p.title}</h2>
+                  <p className="mt-2 flex-1 text-sm text-muted-foreground">{p.excerpt}</p>
+                  <a href="#" className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-emerald-600 hover:text-emerald-700">
+                    Read more
+                    <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                  </a>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
-      </div>
+      </section>
     </main>
   );
-} 
+}
