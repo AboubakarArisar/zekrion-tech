@@ -16,21 +16,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zekrion Technologies | MVPs in Weeks",
+  title: "Stackio lab | MVPs in Weeks",
   description:
-    "Zekrion builds modern websites, mobile apps, AI agents, and automation. Launch fast with quality.",
-  metadataBase: new URL("https://zekrion-technologies.vercel.app"),
+    "Stackio lab builds modern websites, mobile apps, AI agents, and automation. Launch fast with quality.",
+  metadataBase: new URL("https://stackio-lab.vercel.app"),
   openGraph: {
-    title: "Zekrion Technologies",
+    title: "Stackio lab",
     description:
       "We transform ideas into impactful digital products. Websites, apps, AI, automation.",
-    url: "https://zekrion-technologies.vercel.app",
-    siteName: "Zekrion Technologies",
+    url: "https://stackio-lab.vercel.app",
+    siteName: "Stackio lab",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zekrion Technologies",
+    title: "Stackio lab",
     description:
       "We transform ideas into impactful digital products. Websites, apps, AI, automation.",
   },

@@ -207,6 +207,8 @@
   .animate-pop { animation: pop 400ms cubic-bezier(.2,.7,.3,1) 1 both; }
   .animate-float { animation: float 6s ease-in-out infinite; }
   .animate-float-delayed { animation: float 6s ease-in-out 1.5s infinite; }
+  .brand-float { animation: brand-float 4.8s ease-in-out infinite; }
+  .brand-glow { animation: brand-glow 3.6s ease-in-out infinite; }
   .marquee { animation: marquee 28s linear infinite; }
   .marquee:hover { animation-play-state: paused; }
 }
@@ -216,12 +218,17 @@
 
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1 !important; transform: none !important; transition: none; }
-  .gradient-text, .aurora::before, .animate-float, .animate-float-delayed, .marquee { animation: none !important; }
+  .gradient-text, .aurora::before, .animate-float, .animate-float-delayed, .brand-float, .brand-glow, .marquee { animation: none !important; }
 }
 
 @keyframes fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes pop { from { opacity:0; transform: scale(.94); } to { opacity:1; transform: scale(1); } }
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes brand-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes brand-glow {
+  0%,100% { filter: drop-shadow(0 0 0 rgba(16, 185, 129, 0)); }
+  50% { filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.35)); }
+}
 @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 @keyframes text-shine { to { background-position: 200% center; } }
 @keyframes shimmer { to { left: 150%; } }

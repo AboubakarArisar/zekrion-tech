@@ -6,8 +6,8 @@ export default function SiteFooter() {
           {/* Company */}
           <div>
             <div className='flex items-center gap-2 mb-4'>
-              <img src="https://res.cloudinary.com/dnpxugbk9/image/upload/v1759434259/zekrion_logo_mluaaf.png" alt="Logo" className='w-10 h-10' />
-              <span className='font-bold'>Zekrion</span>
+              <img src="https://res.cloudinary.com/dnpxugbk9/image/upload/v1759434259/zekrion_logo_mluaaf.png" alt="Stackio lab logo" className='w-10 h-10 brand-float' />
+              <span className='font-bold brand-glow'><span className='gradient-text'>Stackio</span> lab</span>
             </div>
             <p className='text-sm text-muted-foreground mb-4'>
               We transform ideas into revenue-ready products. Built for non-technical founders.
@@ -53,7 +53,7 @@ export default function SiteFooter() {
         </div>
 
         <div className='border-t pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground'>
-          <div>© {new Date().getFullYear()} Zekrion Technologies. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Stackio lab. All rights reserved.</div>
           <div className='flex items-center gap-4'>
             <span>Built with ❤️ by
               <a href="https://github.com/AboubakarArisar" target="_blank" rel="noopener noreferrer"> pindaricoders</a>

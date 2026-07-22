@@ -71,14 +71,14 @@ export default function Preloader() {
           <span className="absolute inset-4 rounded-full bg-emerald-500/15 blur-xl animate-pulse" />
           <img
             src="https://res.cloudinary.com/dnpxugbk9/image/upload/v1759434259/zekrion_logo_mluaaf.png"
-            alt="Zekrion"
-            className="relative h-16 w-16 animate-float drop-shadow-lg"
+            alt="Stackio lab"
+            className="relative h-16 w-16 brand-float drop-shadow-lg"
           />
         </div>
 
         <div className="flex flex-col items-center gap-3">
           <span className="text-xl font-semibold tracking-wide">
-            <span className="gradient-text">Zekrion</span> Technologies
+            <span className="gradient-text">Stackio</span> lab
           </span>
 
           <div className="relative h-1.5 w-60 overflow-hidden rounded-full bg-secondary">

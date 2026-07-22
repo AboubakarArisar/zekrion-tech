@@ -33,9 +33,12 @@ export default function SiteHeader() {
         <a href="/" className="group flex items-center gap-2">
           <img
             src="https://res.cloudinary.com/dnpxugbk9/image/upload/v1759434259/zekrion_logo_mluaaf.png"
-            alt="Zekrion"
-            className="h-10 w-10 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
+            alt="Stackio lab"
+            className="h-10 w-10 brand-float transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
           />
+          <span className="text-base font-semibold tracking-tight brand-glow">
+            <span className="gradient-text">Stackio</span> lab
+          </span>
         </a>
 
         <nav className="hidden md:flex items-center gap-7 text-sm font-semibold text-muted-foreground">
